@@ -13,7 +13,7 @@
   * As a logged in user, I want to be able to view options for where I can drop off trash and recyclable goods that I have collected from "trashed" areas.
 
 # Area Search
-  * As a logged in user, I want to be able to enter an area, street, or beach name in to a search bar that will display any nearby areas that are "trashed". 
+  * As a logged in user, I want to be able to enter an area, street, or beach name in to a search bar, so that I can see any nearby areas that are "trashed". 
 
 # Calendar/Events
   * As a logged in user, I want to be able to create an event to organize a clean up for a specific "trashed" area, so that others can attend.
