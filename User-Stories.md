@@ -11,6 +11,7 @@
   * As a logged in user, I want to be able to create a "trashed" area that will display on the map with a marker, so that other users know the area needs cleaned
   * As a logged in user, I want to be able to delete a "trashed" area that will remove its marker from the map, so that other users know the area has been cleaned
   * As a logged in user, I want to be able to view options for where I can drop off trash and recyclable goods that I have collected from "trashed" areas.
+  * As a logged in user, I want to be able to update "trashed" areas that I created, so that I can make necessary changes. 
 
 # Area Search
   * As a logged in user, I want to be able to enter an area, street, or beach name in to a search bar, so that I can see any nearby areas that are "trashed". 
@@ -23,7 +24,9 @@
 
 # Item alternatives/tips
   * As a logged in user, I'd like to browse items by category, so that I can more easily find items I am interested in.
-  * As a logged in user, I want to be share alternatives for everyday items with other users, so they can limit trash and plastic use. 
+  * As a logged in user, I want to be able to share alternatives for everyday items with other users, so they can limit trash and plastic use.
+  * As a logged in user, I want to be able to update alternatives for everyday items that Ive created, so that I can make necessary changes. 
+  * As a logged in user, I want to be able to delete alternatives for everyday items that I've created, so I can remove a post I no longer wish to display. 
 
 
  
