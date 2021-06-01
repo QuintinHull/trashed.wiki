@@ -16,10 +16,10 @@
 # Area Search
   * As a logged in user, I want to be able to enter an area, street, or beach name in to a search bar, so that I can see any nearby areas that are "trashed". 
 
-# Calendar/Events
+# Events
   * As a logged in user, I want to be able to create an event to organize a clean up for a specific "trashed" area, so that others can attend.
   * As a logged in user, I want to be able to update a created event, so that I can make needed changes.
-  * As a logged in user, I want to be able to view upcoming events on a calendar, so that I can join others who plan to clean a "trashed" area.
+  * As a logged in user, I want to be able to view upcoming events, so that I can join others who plan to clean a "trashed" area.
   * As a logged in user, I want to be able to delete upcoming events, so that other users know the event has been cancelled.
 
 # Item alternatives/tips
